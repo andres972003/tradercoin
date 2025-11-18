@@ -1,0 +1,28 @@
+# Backend dependencies
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+websockets==12.0
+pydantic==2.5.0
+python-multipart==0.0.6
+
+# Frontend dependencies
+streamlit==1.28.1
+requests==2.31.0
+plotly==5.18.0
+
+# Data processing
+pandas==2.1.3
+numpy==1.26.2
+
+# ML/Analytics (for future model integration)
+scikit-learn==1.3.2
+
+# Utilities
+python-dotenv==1.0.0
+
+# Binance API (descomentar cuando implementes la integración real)
+# python-binance==1.0.19
+# O alternativamente:
+# ccxt==4.2.0
+# binance-connector==3.6.0
+

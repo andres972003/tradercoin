@@ -1,0 +1,36 @@
+{
+  "trading": {
+    "symbol": "LTCUSDT",
+    "base_size": 1.0,
+    "max_risk": 0.02,
+    "daily_loss_limit": 0.05,
+    "auto_trading": false,
+    "demo_mode": true
+  },
+  "forecast": {
+    "fast_15m_horizon": 4,
+    "fast_1h_horizon": 4,
+    "slow_4h_horizon": 6,
+    "slow_1d_horizon": 7,
+    "ensemble_weights": {
+      "15m": 0.25,
+      "1h": 0.25,
+      "4h": 0.25,
+      "1d": 0.25
+    },
+    "thresholds": {
+      "min_confidence": 0.6,
+      "volatility_threshold": 0.05
+    }
+  },
+  "binance": {
+    "api_key": "fUsolQLWZBPDFY7yj2COhwcnoZdwruJHAcd2JDZeOZuMbK8CHAyAQHBhO7WCHLp3",
+    "api_secret": "pygaqpzoZPLEK5FT0NOzH5OhYNXNU7fiTXHY8IRca0qiWlFbVMRvHih4ozqK9Jvy",
+    "testnet": true
+  },
+  "system": {
+    "log_level": "INFO",
+    "refresh_interval": 1.0
+  }
+}
+

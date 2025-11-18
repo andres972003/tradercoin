@@ -1,0 +1,68 @@
+2025-11-15 22:30:01,452 - backend.main - INFO - Starting Trading System Backend...
+2025-11-15 22:30:01,452 - backend.main - INFO - Trading System Backend started successfully
+2025-11-15 22:33:24,747 - backend.main - INFO - Shutting down Trading System Backend...
+2025-11-15 22:33:24,748 - backend.main - INFO - Trading System Backend shutdown complete
+2025-11-15 22:33:24,748 - backend.main - INFO - Price stream task cancelled
+2025-11-15 22:33:24,748 - backend.main - INFO - Position monitor task cancelled
+2025-11-15 22:33:26,274 - backend.main - INFO - Starting Trading System Backend...
+2025-11-15 22:33:26,278 - backend.main - INFO - Trading System Backend started successfully
+2025-11-15 22:33:26,284 - backend.main - INFO - Position monitor task cancelled
+2025-11-15 22:33:26,284 - backend.main - INFO - Price stream task cancelled
+2025-11-15 22:33:27,749 - backend.main - INFO - Starting Trading System Backend...
+2025-11-15 22:33:27,750 - backend.main - INFO - Trading System Backend started successfully
+2025-11-15 22:33:29,814 - backend.services.market_data_service - INFO - Fetching 15m klines for LTCUSDT
+2025-11-15 22:33:46,146 - backend.services.market_data_service - INFO - Fetching 15m klines for LTCUSDT
+2025-11-15 22:33:49,802 - backend.services.market_data_service - INFO - Fetching 15m klines for LTCUSDT
+2025-11-15 22:33:49,802 - backend.services.market_data_service - INFO - Fetching 15m klines for LTCUSDT
+2025-11-15 22:33:49,802 - backend.services.market_data_service - INFO - Fetching 15m klines for LTCUSDT
+2025-11-15 22:34:05,797 - backend.main - INFO - Shutting down Trading System Backend...
+2025-11-15 22:34:05,797 - backend.main - INFO - Trading System Backend shutdown complete
+2025-11-15 22:34:05,797 - backend.main - INFO - Price stream task cancelled
+2025-11-15 22:34:05,797 - backend.main - INFO - Position monitor task cancelled
+2025-11-15 22:34:08,390 - backend.main - INFO - Starting Trading System Backend...
+2025-11-15 22:34:08,390 - backend.main - INFO - Trading System Backend started successfully
+2025-11-15 22:34:08,416 - backend.main - INFO - Position monitor task cancelled
+2025-11-15 22:34:08,416 - backend.main - INFO - Price stream task cancelled
+2025-11-15 22:34:10,649 - backend.main - INFO - Starting Trading System Backend...
+2025-11-15 22:34:10,651 - backend.main - INFO - Trading System Backend started successfully
+2025-11-15 22:34:15,235 - backend.main - INFO - Shutting down Trading System Backend...
+2025-11-15 22:34:15,235 - backend.main - INFO - Trading System Backend shutdown complete
+2025-11-15 22:34:15,235 - backend.main - INFO - Price stream task cancelled
+2025-11-15 22:34:15,235 - backend.main - INFO - Position monitor task cancelled
+2025-11-15 22:34:16,904 - backend.main - INFO - Starting Trading System Backend...
+2025-11-15 22:34:16,904 - backend.main - INFO - Trading System Backend started successfully
+2025-11-15 22:34:16,927 - backend.main - INFO - Position monitor task cancelled
+2025-11-15 22:34:16,927 - backend.main - INFO - Price stream task cancelled
+2025-11-15 22:34:18,529 - backend.main - INFO - Starting Trading System Backend...
+2025-11-15 22:34:18,530 - backend.main - INFO - Trading System Backend started successfully
+2025-11-15 22:34:18,530 - backend.main - INFO - Position monitor task cancelled
+2025-11-15 22:34:18,530 - backend.main - INFO - Price stream task cancelled
+2025-11-15 22:34:20,161 - backend.main - INFO - Starting Trading System Backend...
+2025-11-15 22:34:20,161 - backend.main - INFO - Trading System Backend started successfully
+2025-11-15 22:34:48,088 - backend.services.market_data_service - INFO - Fetching 15m klines for LTCUSDT
+2025-11-15 22:34:48,096 - backend.services.market_data_service - INFO - Fetching 1h klines for LTCUSDT
+2025-11-15 22:34:48,107 - backend.services.market_data_service - INFO - Fetching 4h klines for LTCUSDT
+2025-11-15 22:34:48,114 - backend.services.market_data_service - INFO - Fetching 1d klines for LTCUSDT
+2025-11-15 22:34:58,456 - backend.services.market_data_service - INFO - Fetching 15m klines for LTCUSDT
+2025-11-15 22:35:03,355 - backend.services.market_data_service - INFO - Fetching 15m klines for LTCUSDT
+2025-11-15 22:35:44,230 - backend.services.market_data_service - INFO - Fetching 15m klines for LTCUSDT
+2025-11-15 22:35:44,234 - backend.services.market_data_service - INFO - Fetching 15m klines for LTCUSDT
+2025-11-15 22:35:44,238 - backend.services.market_data_service - INFO - Fetching 15m klines for LTCUSDT
+2025-11-15 22:35:59,482 - backend.main - INFO - Shutting down Trading System Backend...
+2025-11-15 22:35:59,482 - backend.main - INFO - Trading System Backend shutdown complete
+2025-11-15 22:35:59,482 - backend.main - INFO - Price stream task cancelled
+2025-11-15 22:35:59,482 - backend.main - INFO - Position monitor task cancelled
+2025-11-15 22:36:01,522 - backend.main - INFO - Starting Trading System Backend...
+2025-11-15 22:36:01,522 - backend.main - INFO - Trading System Backend started successfully
+2025-11-15 22:36:01,534 - backend.main - INFO - Position monitor task cancelled
+2025-11-15 22:36:01,534 - backend.main - INFO - Price stream task cancelled
+2025-11-15 22:36:03,571 - backend.main - INFO - Starting Trading System Backend...
+2025-11-15 22:36:03,573 - backend.main - INFO - Trading System Backend started successfully
+2025-11-15 22:36:21,290 - backend.services.market_data_service - INFO - Fetching 15m klines for LTCUSDT
+2025-11-15 22:36:21,306 - backend.services.market_data_service - INFO - Fetching 1h klines for LTCUSDT
+2025-11-15 22:36:21,314 - backend.services.market_data_service - INFO - Fetching 4h klines for LTCUSDT
+2025-11-15 22:36:21,324 - backend.services.market_data_service - INFO - Fetching 1d klines for LTCUSDT
+2025-11-15 22:38:24,412 - backend.main - INFO - Shutting down Trading System Backend...
+2025-11-15 22:38:24,412 - backend.main - INFO - Trading System Backend shutdown complete
+2025-11-15 22:38:24,412 - backend.main - INFO - Price stream task cancelled
+2025-11-15 22:38:24,412 - backend.main - INFO - Position monitor task cancelled
